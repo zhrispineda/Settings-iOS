@@ -8,9 +8,9 @@ import SwiftUI
 // MARK: - Global variables
 /// Global variables for access across views. (forceCellular, forcePhysical, developerMode)
 struct Configuration {
-    let forceCellular = false
+    let forceCellular = true
     let forcePhysical = true
-    let developerMode = true
+    let developerMode = false
 }
 
 let configuration = Configuration()
